@@ -143,8 +143,7 @@ It is intended for:
 
 ## License
 
-[This work is shared for informational and research purposes. Further usage or implementation should be discussed with the author.](https://lambmeister.com)
-
+[Designing a Unified Digital Infrastructure OS for Emerging Economies](https://medium.com/@lambmeister7/designing-a-unified-digital-infrastructure-os-for-emerging-economies-2631cd9a5f39) © 2026 by [Lambert Agbeehia](https://lambmeister.com) is licensed under [Creative Commons Attribution 4.0 International](https://creativecommons.org/licenses/by/4.0/).
 ---
 
 
